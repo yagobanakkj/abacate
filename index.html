@@ -1,0 +1,49 @@
+
+ 
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Calma Pessoal</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: #111;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-family: Arial, sans-serif;
+        cursor: pointer;
+        user-select: none;
+    }
+
+    h1 {
+        font-size: 48px;
+        text-shadow: 0 0 20px red;
+    }
+</style>
+</head>
+<body>
+
+<h1>CALMA PESSOAL</h1>
+
+<!-- Áudio super estourado (coloque seu próprio arquivo) -->
+<audio id="loudAudio">
+    <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    // Cada clique toca o áudio
+    document.body.addEventListener("click", () => {
+        const audio = document.getElementById("loudAudio");
+        audio.volume = 1.0; // volume no máximo
+        audio.currentTime = 0; // reinicia
+        audio.play();
+    });
+</script>
+
+</body>
+</html>
